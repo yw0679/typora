@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 340" width="760" height="340">
+  <defs>
+    <marker id="arr-w" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#e2e8f0"/>
+    </marker>
+    <marker id="arr-m" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#64748b"/>
+    </marker>
+    <marker id="arr-y" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#fbbf24"/>
+    </marker>
+    <marker id="arr-b" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#60a5fa"/>
+    </marker>
+    <marker id="arr-t" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#2dd4bf"/>
+    </marker>
+  </defs>
+
+  <!-- Minimal dark academic background -->
+  <rect x="0" y="0" width="760" height="340" rx="8" fill="#0f141e"/>
+  <rect x="0.75" y="0.75" width="758.5" height="338.5" rx="7.5" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+
+  <!-- Subtle vertical divider -->
+  <line x1="365" y1="24" x2="365" y2="316" stroke="#1e293b" stroke-width="1.2" stroke-dasharray="4,4"/>
+
+  <!-- ==================== PANEL (a): Coordinate components ==================== -->
+  <text x="26" y="34" font-family="'Times New Roman', Georgia, serif" font-size="15" fill="#94a3b8">(a)</text>
+
+  <!-- Axes -->
+  <line x1="85" y1="260" x2="325" y2="260" stroke="#64748b" stroke-width="1.2" marker-end="url(#arr-m)"/>
+  <line x1="110" y1="282" x2="110" y2="55" stroke="#64748b" stroke-width="1.2" marker-end="url(#arr-m)"/>
+  <text x="330" y="264" font-family="'Times New Roman', Georgia, serif" font-size="15" font-style="italic" fill="#94a3b8">x</text>
+  <text x="106" y="46" font-family="'Times New Roman', Georgia, serif" font-size="15" font-style="italic" fill="#94a3b8">z</text>
+
+  <!-- Projection dashed lines for Delta p = (159, 139) -->
+  <line x1="159" y1="139" x2="159" y2="260" stroke="#fbbf24" stroke-width="1" stroke-dasharray="3,3" stroke-opacity="0.7"/>
+  <line x1="110" y1="139" x2="159" y2="139" stroke="#fbbf24" stroke-width="1" stroke-dasharray="3,3" stroke-opacity="0.7"/>
+  <text x="128" y="278" font-family="'Times New Roman', Georgia, serif" font-size="14" font-style="italic" fill="#fbbf24">Δx</text>
+  <text x="82" y="204" font-family="'Times New Roman', Georgia, serif" font-size="14" font-style="italic" fill="#fbbf24">Δz</text>
+
+  <!-- Projection dashed lines for u = (233, 174) -->
+  <line x1="233" y1="174" x2="233" y2="260" stroke="#60a5fa" stroke-width="1" stroke-dasharray="3,3" stroke-opacity="0.7"/>
+  <line x1="110" y1="174" x2="233" y2="174" stroke="#60a5fa" stroke-width="1" stroke-dasharray="3,3" stroke-opacity="0.7"/>
+  <text x="195" y="278" font-family="'Times New Roman', Georgia, serif" font-size="14" font-style="italic" fill="#60a5fa">u<tspan dy="3" font-size="10">x</tspan></text>
+  <text x="84" y="179" font-family="'Times New Roman', Georgia, serif" font-size="14" font-style="italic" fill="#60a5fa">u<tspan dy="3" font-size="10">z</tspan></text>
+
+  <!-- Vector Delta p -->
+  <line x1="110" y1="260" x2="157" y2="143" stroke="#fbbf24" stroke-width="2.2" marker-end="url(#arr-y)"/>
+  <text x="150" y="128" font-family="'Times New Roman', Georgia, serif" font-size="15" fill="#fbbf24">
+    <tspan font-style="italic">Δ</tspan><tspan font-weight="bold">p</tspan> = <tspan font-weight="bold">p</tspan><tspan dy="3" font-size="10">d</tspan><tspan dy="-3"> − </tspan><tspan font-weight="bold">p</tspan><tspan dy="3" font-size="10">r</tspan>
+  </text>
+
+  <!-- Vector u (unit vector) -->
+  <line x1="110" y1="260" x2="229" y2="177" stroke="#60a5fa" stroke-width="2.2" marker-end="url(#arr-b)"/>
+  <text x="238" y="175" font-family="'Times New Roman', Georgia, serif" font-size="15" fill="#60a5fa">
+    <tspan font-weight="bold">u</tspan>  (|<tspan font-weight="bold">u</tspan>| = 1)
+  </text>
+
+  <!-- Origin point -->
+  <circle cx="110" cy="260" r="3.5" fill="#e2e8f0"/>
+  <text x="90" y="275" font-family="'Times New Roman', Georgia, serif" font-size="14" font-weight="bold" fill="#cbd5e1">p<tspan dy="3" font-size="10" font-weight="normal">r</tspan></text>
+
+  <!-- Algebraic formula at bottom of panel (a) -->
+  <text x="188" y="315" text-anchor="middle" font-family="'Times New Roman', Georgia, serif" font-size="15" fill="#e2e8f0">
+    <tspan font-weight="bold" fill="#60a5fa">u</tspan><tspan dy="-5" font-size="10" fill="#60a5fa">T</tspan><tspan dy="5" fill="#fbbf24"><tspan font-style="italic">Δ</tspan><tspan font-weight="bold">p</tspan></tspan> = <tspan font-style="italic" fill="#60a5fa">u</tspan><tspan dy="3" font-size="10" font-style="italic" fill="#60a5fa">x</tspan><tspan dy="-3" font-style="italic" fill="#fbbf24">Δx</tspan> + <tspan font-style="italic" fill="#60a5fa">u</tspan><tspan dy="3" font-size="10" font-style="italic" fill="#60a5fa">y</tspan><tspan dy="-3" font-style="italic" fill="#fbbf24">Δy</tspan> + <tspan font-style="italic" fill="#60a5fa">u</tspan><tspan dy="3" font-size="10" font-style="italic" fill="#60a5fa">z</tspan><tspan dy="-3" font-style="italic" fill="#fbbf24">Δz</tspan>
+  </text>
+
+
+  <!-- ==================== PANEL (b): Geometric projection ==================== -->
+  <text x="386" y="34" font-family="'Times New Roman', Georgia, serif" font-size="15" fill="#94a3b8">(b)</text>
+
+  <!-- Incoming parallel rays (from satellite) -->
+  <!-- Ray to p_d (495, 110) -->
+  <line x1="593" y1="41" x2="498" y2="108" stroke="#60a5fa" stroke-width="1.4" marker-end="url(#arr-b)"/>
+  <!-- Ray to P (547.4, 184.8) -->
+  <line x1="646" y1="116" x2="551" y2="182" stroke="#60a5fa" stroke-width="1.4" marker-end="url(#arr-b)"/>
+
+  <!-- Highlighted projection segment: P (547.4, 184.8) to p_r (440, 260) -->
+  <line x1="547.4" y1="184.8" x2="443" y2="258" stroke="#2dd4bf" stroke-width="3"/>
+
+  <!-- Wavefront perpendicular line from p_d (495, 110) to P (547.4, 184.8) -->
+  <line x1="495" y1="110" x2="547.4" y2="184.8" stroke="#2dd4bf" stroke-width="1.2" stroke-dasharray="4,3"/>
+
+  <!-- Right-angle mark at P (547.4, 184.8) -->
+  <polyline points="539.2,190.5 533.5,182.3 541.7,176.6" fill="none" stroke="#2dd4bf" stroke-width="1.1"/>
+
+  <!-- Vector Delta p from p_r (440, 260) to p_d (495, 110) -->
+  <line x1="440" y1="260" x2="493.5" y2="114" stroke="#fbbf24" stroke-width="2.2" marker-end="url(#arr-y)"/>
+  <text x="444" y="176" font-family="'Times New Roman', Georgia, serif" font-size="15" fill="#fbbf24">
+    <tspan font-style="italic">Δ</tspan><tspan font-weight="bold">p</tspan>
+  </text>
+
+  <!-- Angle arc theta between Delta p (70 deg) and u (35 deg) at (440, 260) radius 42 -->
+  <!-- 70 deg: (440 + 42*0.342, 260 - 42*0.940) = (454.4, 220.5) -->
+  <!-- 35 deg: (440 + 42*0.819, 260 - 42*0.574) = (474.4, 235.9) -->
+  <path d="M 454.4 220.5 A 42 42 0 0 1 474.4 235.9" fill="none" stroke="#e2e8f0" stroke-width="1.1"/>
+  <text x="472" y="218" font-family="'Times New Roman', Georgia, serif" font-size="15" font-style="italic" fill="#e2e8f0">θ</text>
+
+  <!-- Unit vector u label along ray -->
+  <line x1="590" y1="88" x2="635" y2="56.5" stroke="#e2e8f0" stroke-width="1.6" marker-end="url(#arr-w)"/>
+  <text x="641" y="57" font-family="'Times New Roman', Georgia, serif" font-size="15" font-weight="bold" fill="#f8fafc">u</text>
+
+  <!-- Points -->
+  <circle cx="440" cy="260" r="3.8" fill="#60a5fa"/>
+  <text x="420" y="275" font-family="'Times New Roman', Georgia, serif" font-size="15" font-weight="bold" fill="#f8fafc">p<tspan dy="3" font-size="10" font-weight="normal">r</tspan></text>
+
+  <circle cx="495" cy="110" r="3.8" fill="#60a5fa"/>
+  <text x="472" y="106" font-family="'Times New Roman', Georgia, serif" font-size="15" font-weight="bold" fill="#f8fafc">p<tspan dy="3" font-size="10" font-weight="normal">d</tspan></text>
+
+  <circle cx="547.4" cy="184.8" r="3" fill="#2dd4bf"/>
+  <text x="556" y="196" font-family="'Times New Roman', Georgia, serif" font-size="14" font-style="italic" fill="#2dd4bf">P</text>
+
+  <!-- Projection dimension bracket under P -> p_r -->
+  <text x="515" y="250" font-family="'Times New Roman', Georgia, serif" font-size="15" fill="#2dd4bf">
+    |<tspan font-style="italic">Δ</tspan><tspan font-weight="bold">p</tspan>| cos <tspan font-style="italic">θ</tspan> = <tspan font-weight="bold">u</tspan><tspan dy="-5" font-size="10">T</tspan><tspan dy="5"><tspan font-style="italic">Δ</tspan><tspan font-weight="bold">p</tspan></tspan>
+  </text>
+
+  <!-- Bottom note -->
+  <text x="565" y="315" text-anchor="middle" font-family="'Times New Roman', Georgia, serif" font-size="14.5" fill="#94a3b8">
+    |<tspan font-weight="bold">u</tspan>| = 1  ⇒  <tspan font-weight="bold" fill="#60a5fa">u</tspan><tspan dy="-5" font-size="10" fill="#60a5fa">T</tspan><tspan dy="5" fill="#fbbf24"><tspan font-style="italic">Δ</tspan><tspan font-weight="bold">p</tspan></tspan> = <tspan fill="#2dd4bf">|<tspan font-style="italic">P</tspan><tspan font-weight="bold">p</tspan><tspan dy="3" font-size="10">r</tspan><tspan dy="-3">|</tspan></tspan>
+  </text>
+</svg>
