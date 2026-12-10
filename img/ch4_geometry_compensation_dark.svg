@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 450" width="740" height="450">
+  <defs>
+    <marker id="arr-w" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#e2e8f0"/>
+    </marker>
+    <marker id="arr-m" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#94a3b8"/>
+    </marker>
+    <marker id="arr-b" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#60a5fa"/>
+    </marker>
+    <marker id="arr-r" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#fb7185"/>
+    </marker>
+    <pattern id="water-hatch-dark" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="10" stroke="#334155" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Minimal dark academic background -->
+  <rect x="0" y="0" width="740" height="450" rx="8" fill="#0f141e"/>
+  <rect x="0.75" y="0.75" width="738.5" height="448.5" rx="7.5" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+
+  <!-- Water surface & hatch -->
+  <rect x="70" y="285" width="580" height="14" fill="url(#water-hatch-dark)"/>
+  <line x1="70" y1="285" x2="650" y2="285" stroke="#cbd5e1" stroke-width="1.6"/>
+  <text x="658" y="289" font-family="'Times New Roman', Georgia, serif" font-size="15" font-style="italic" fill="#cbd5e1">z<tspan dy="4" font-size="11" font-style="normal">w</tspan></text>
+
+  <!-- Fixed reference elevation dashed line -->
+  <line x1="70" y1="205" x2="650" y2="205" stroke="#64748b" stroke-width="1.2" stroke-dasharray="6,4"/>
+  <text x="658" y="209" font-family="'Times New Roman', Georgia, serif" font-size="15" font-style="italic" fill="#94a3b8">z<tspan dy="4" font-size="11" font-style="normal">ref</tspan></text>
+
+  <!-- Vertical axis through p_r to mirror point p'_r -->
+  <line x1="270" y1="155" x2="270" y2="415" stroke="#475569" stroke-width="1" stroke-dasharray="4,4"/>
+
+  <!-- Dimension lines on the left: h and Delta z_t -->
+  <!-- h: from z_ref (205) to z_w (285) -->
+  <line x1="125" y1="208" x2="125" y2="282" stroke="#e2e8f0" stroke-width="1.2" marker-start="url(#arr-w)" marker-end="url(#arr-w)"/>
+  <text x="108" y="250" font-family="'Times New Roman', Georgia, serif" font-size="17" font-style="italic" fill="#f8fafc">h</text>
+
+  <!-- Delta z_t: from p_r (155) to z_ref (205) -->
+  <line x1="175" y1="155" x2="266" y2="155" stroke="#334155" stroke-width="1" stroke-dasharray="3,3"/>
+  <line x1="185" y1="158" x2="185" y2="202" stroke="#fb7185" stroke-width="1.2" marker-start="url(#arr-r)" marker-end="url(#arr-r)"/>
+  <text x="148" y="185" font-family="'Times New Roman', Georgia, serif" font-size="16" font-style="italic" fill="#fb7185">Δz<tspan dy="4" font-size="11">t</tspan></text>
+
+  <!-- Total mirror vertical distance 2(h + Delta z_t) -->
+  <line x1="218" y1="158" x2="218" y2="412" stroke="#94a3b8" stroke-width="1" marker-start="url(#arr-m)" marker-end="url(#arr-m)"/>
+  <line x1="212" y1="415" x2="266" y2="415" stroke="#334155" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="131" y="355" font-family="'Times New Roman', Georgia, serif" font-size="15" fill="#94a3b8">2(<tspan font-style="italic">h</tspan> + <tspan font-style="italic">Δz</tspan><tspan dy="3" font-size="11" font-style="italic">t</tspan><tspan dy="-3">)</tspan></text>
+
+  <!-- Incoming parallel GNSS rays (elevation e = 35 deg) -->
+  <!-- Ray 1: to direct antenna p_d (289, 102) -->
+  <line x1="404" y1="21" x2="292" y2="100" stroke="#60a5fa" stroke-width="1.4" marker-end="url(#arr-b)"/>
+
+  <!-- Ray 2 (virtual parallel ray to p_r = (270, 155)) -->
+  <line x1="434" y1="40" x2="307.7" y2="128.6" stroke="#475569" stroke-width="1.1" stroke-dasharray="4,3"/>
+  <!-- Highlighted lever-arm projection segment: P1 (307.7, 128.6) to p_r (270, 155) -->
+  <line x1="307.7" y1="128.6" x2="272" y2="153.6" stroke="#2dd4bf" stroke-width="2.5"/>
+
+  <!-- Wavefront 1: perpendicular from p_d (289, 102) to P1 (307.7, 128.6) -->
+  <line x1="289" y1="102" x2="307.7" y2="128.6" stroke="#2dd4bf" stroke-width="1.1" stroke-dasharray="3,2"/>
+  <!-- Right-angle mark at P1 -->
+  <polyline points="301.2,133.1 296.7,126.6 303.2,122.1" fill="none" stroke="#2dd4bf" stroke-width="1"/>
+
+  <!-- Ray 3: incoming to specular point S (456, 285) -->
+  <line x1="650" y1="149" x2="458" y2="283.5" stroke="#60a5fa" stroke-width="1.4" marker-end="url(#arr-b)"/>
+  <!-- Reflected ray: S (456, 285) to p_r (270, 155) -->
+  <line x1="456" y1="285" x2="273" y2="157" stroke="#60a5fa" stroke-width="1.4" marker-end="url(#arr-b)"/>
+
+  <!-- Virtual extension from S (456, 285) to mirror point p'_r (270, 415) -->
+  <line x1="456" y1="285" x2="392.2" y2="329.5" stroke="#475569" stroke-width="1.2" stroke-dasharray="5,3"/>
+  <!-- Highlighted extra reflection path: P2 (392.2, 329.5) to p'_r (270, 415) -->
+  <line x1="392.2" y1="329.5" x2="270" y2="415" stroke="#fb7185" stroke-width="2.5"/>
+
+  <!-- Wavefront 2: perpendicular from p_r (270, 155) to P2 (392.2, 329.5) -->
+  <line x1="270" y1="155" x2="392.2" y2="329.5" stroke="#fb7185" stroke-width="1.1" stroke-dasharray="3,3"/>
+  <!-- Right-angle mark at P2 -->
+  <polyline points="385.7,334.0 380.2,326.1 388.1,320.6" fill="none" stroke="#fb7185" stroke-width="1"/>
+
+  <!-- Elevation angle arc e_{t,s} at S (456, 285) -->
+  <path d="M 504 285 A 48 48 0 0 0 495.3 257.5" fill="none" stroke="#cbd5e1" stroke-width="1.1"/>
+  <text x="510" y="276" font-family="'Times New Roman', Georgia, serif" font-size="15" font-style="italic" fill="#e2e8f0">e<tspan dy="4" font-size="11">t,s</tspan></text>
+
+  <!-- Satellite unit vector u_{t,s} -->
+  <line x1="560" y1="115" x2="615" y2="76.5" stroke="#e2e8f0" stroke-width="1.8" marker-end="url(#arr-w)"/>
+  <text x="622" y="78" font-family="'Times New Roman', Georgia, serif" font-size="16" font-weight="bold" fill="#f8fafc">u<tspan dy="4" font-size="11" font-weight="normal" font-style="italic">t,s</tspan></text>
+
+  <!-- UAV simplified rigid body (tilted 20 deg) -->
+  <line x1="248" y1="118" x2="312" y2="140" stroke="#e2e8f0" stroke-width="2.6" stroke-linecap="round"/>
+  <!-- Lever arm shaft between p_d (289, 102) and p_r (270, 155) -->
+  <line x1="289" y1="102" x2="270" y2="155" stroke="#cbd5e1" stroke-width="1.8"/>
+
+  <!-- Key points -->
+  <!-- p_d -->
+  <circle cx="289" cy="102" r="4" fill="#60a5fa"/>
+  <text x="252" y="96" font-family="'Times New Roman', Georgia, serif" font-size="16" font-weight="bold" fill="#f8fafc">p<tspan dy="4" font-size="11" font-weight="normal">d,<tspan font-style="italic">t</tspan></tspan></text>
+
+  <!-- p_t (body center) -->
+  <circle cx="280" cy="129" r="3.5" fill="#0f141e" stroke="#e2e8f0" stroke-width="1.6"/>
+  <text x="234" y="136" font-family="'Times New Roman', Georgia, serif" font-size="15" font-weight="bold" fill="#94a3b8">p<tspan dy="4" font-size="11" font-weight="normal" font-style="italic">t</tspan></text>
+
+  <!-- p_r -->
+  <circle cx="270" cy="155" r="4" fill="#60a5fa"/>
+  <text x="233" y="164" font-family="'Times New Roman', Georgia, serif" font-size="16" font-weight="bold" fill="#f8fafc">p<tspan dy="4" font-size="11" font-weight="normal">r,<tspan font-style="italic">t</tspan></tspan></text>
+
+  <!-- Mirror point p'_r -->
+  <circle cx="270" cy="415" r="3.5" fill="#0f141e" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="278" y="423" font-family="'Times New Roman', Georgia, serif" font-size="16" font-weight="bold" fill="#e2e8f0">p'<tspan dy="4" font-size="11" font-weight="normal">r,<tspan font-style="italic">t</tspan></tspan></text>
+
+  <!-- Specular point S -->
+  <circle cx="456" cy="285" r="3.2" fill="#e2e8f0"/>
+  <text x="452" y="305" font-family="'Times New Roman', Georgia, serif" font-size="15" font-style="italic" fill="#e2e8f0">S</text>
+
+  <!-- Formula annotations pointing directly to the two highlighted path segments -->
+  <!-- Term 1: lever arm projection -->
+  <line x1="296" y1="146" x2="365" y2="162" stroke="#2dd4bf" stroke-width="0.9"/>
+  <text x="370" y="166" font-family="'Times New Roman', Georgia, serif" font-size="15" fill="#2dd4bf">
+    <tspan font-weight="bold">u</tspan><tspan dy="4" font-size="10" font-style="italic">t,s</tspan><tspan dy="-9" font-size="10">T</tspan><tspan dy="5">(</tspan><tspan font-weight="bold">p</tspan><tspan dy="4" font-size="10">d,<tspan font-style="italic">t</tspan></tspan><tspan dy="-4"> − </tspan><tspan font-weight="bold">p</tspan><tspan dy="4" font-size="10">r,<tspan font-style="italic">t</tspan></tspan><tspan dy="-4">)</tspan>
+  </text>
+
+  <!-- Term 2: reflection path 2(h + Delta z_t) sin e -->
+  <text x="358" y="392" font-family="'Times New Roman', Georgia, serif" font-size="15.5" fill="#fb7185">
+    2(<tspan font-style="italic">h</tspan> + <tspan font-style="italic">Δz</tspan><tspan dy="4" font-size="11" font-style="italic">t</tspan><tspan dy="-4">) sin </tspan><tspan font-style="italic">e</tspan><tspan dy="4" font-size="11" font-style="italic">t,s</tspan>
+  </text>
+</svg>
